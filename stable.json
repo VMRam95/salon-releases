@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 23,
-  "versionName": "2.6.2",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.6.2/salon-2.6.2.apk",
-  "size": 1216886,
-  "sha256": "f9589482fefeb20d3ed8381d087b481a22aebbe65c03a369fee91ff4767ae18d",
-  "notes": "Conexiones rápidas de Wi-Fi y cascos, barra compacta en tres grupos, HDMI en reposo en gris y apps por último uso."
+  "versionCode": 24,
+  "versionName": "2.7.0",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.7.0/salon-2.7.0.apk",
+  "size": 1220982,
+  "sha256": "0678f6f5ba4d412d6bb0818cca7b5f1bd2ee7e2c963e1c81ba767e22e873fb37",
+  "notes": "Marco de selección deslizante y animaciones con el mismo ritmo"
 }
