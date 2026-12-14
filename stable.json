@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 14,
-  "versionName": "2.5.0",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.5.0/salon-2.5.0.apk",
+  "versionCode": 20,
+  "versionName": "2.5.6",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.5.6/salon-2.5.6.apk",
   "size": 921008,
-  "sha256": "891d76b14b04f745b425bf4e036fef06eeee74bd955b410767cbb5aec9c6d974",
-  "notes": "Notificaciones de todas las apps en la campanita y un solo salvapantallas."
+  "sha256": "3d7bb92eb40556f21bae5b2e4e10e7ae04f8054d6a64a4de37aa64c2904125b0",
+  "notes": "Más fluido: filas, Solo fondo y paneles con menos trabajo para la GPU."
 }
