@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 25,
-  "versionName": "2.7.1",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.7.1/salon-2.7.1.apk",
-  "size": 1212790,
-  "sha256": "459d6eb68906ff2cc199d85990ef3ff0dd59cce7028e870af60b27477e388708",
-  "notes": "Iconos propios de Bluetooth, Wi-Fi e invitados"
+  "versionCode": 26,
+  "versionName": "2.8.0",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.0/salon-2.8.0.apk",
+  "size": 1216886,
+  "sha256": "ade354f8ce1962e59bcef6beb91ca46db10b7961c98686842649a92e8784cc82",
+  "notes": "Paneles de Wi-Fi y Bluetooth separados con interruptor; aviso al desconectar un HDMI"
 }
