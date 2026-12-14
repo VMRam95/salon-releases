@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "packageId": "com.vmram.salon",
+  "versionCode": 7,
+  "versionName": "2.3.1",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.3.1/salon-2.3.1.apk",
+  "size": 908650,
+  "sha256": "cca616d02ae713e2afa801daa637d17d3562036d9ceae50bb5e36f59b6feb14a",
+  "notes": "Salón se actualiza solo desde GitHub."
+}
