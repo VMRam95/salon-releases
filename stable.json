@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 12,
-  "versionName": "2.4.4",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.4.4/salon-2.4.4.apk",
+  "versionCode": 13,
+  "versionName": "2.4.5",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.4.5/salon-2.4.5.apk",
   "size": 916912,
-  "sha256": "b4e65b5d836b5c59df3f64fae0b3257e00ba9aa2db2ebbc397c2a9ca4ed01219",
-  "notes": "Vuelve al inicio tras actualizarse (Android 11)."
+  "sha256": "1659a1d688b105143852dc51b8f43c62ce188c6ac41f83c66b7fe848a58e6eba",
+  "notes": "Prueba de vuelta al inicio tras actualizar."
 }
