@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 13,
-  "versionName": "2.4.5",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.4.5/salon-2.4.5.apk",
-  "size": 916912,
-  "sha256": "1659a1d688b105143852dc51b8f43c62ce188c6ac41f83c66b7fe848a58e6eba",
-  "notes": "Prueba de vuelta al inicio tras actualizar."
+  "versionCode": 14,
+  "versionName": "2.5.0",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.5.0/salon-2.5.0.apk",
+  "size": 921008,
+  "sha256": "891d76b14b04f745b425bf4e036fef06eeee74bd955b410767cbb5aec9c6d974",
+  "notes": "Notificaciones de todas las apps en la campanita y un solo salvapantallas."
 }
