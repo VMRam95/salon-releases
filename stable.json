@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 29,
-  "versionName": "2.8.3",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.3/salon-2.8.3.apk",
+  "versionCode": 30,
+  "versionName": "2.8.4",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.4/salon-2.8.4.apk",
   "size": 1467442,
-  "sha256": "7c10d21b744a2018125510cb8704f2fed16c5184a562b4b7b0894ec91f0c81fe",
-  "notes": "Icono de cada app en las notificaciones; el aviso de HDMI desconectado usa el mismo dibujo en gris"
+  "sha256": "d84fb8d6ea2bcad3fd26a036097d4aef0caa9d1e29a992284087e98050c971cd",
+  "notes": "Campana: Borrar arriba y versión que busca actualizaciones en la esquina"
 }
