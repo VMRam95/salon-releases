@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 30,
-  "versionName": "2.8.4",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.4/salon-2.8.4.apk",
-  "size": 1467442,
-  "sha256": "d84fb8d6ea2bcad3fd26a036097d4aef0caa9d1e29a992284087e98050c971cd",
-  "notes": "Campana: Borrar arriba y versión que busca actualizaciones en la esquina"
+  "versionCode": 41,
+  "versionName": "2.9.0",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.9.0/salon-2.9.0.apk",
+  "size": 1471538,
+  "sha256": "99c9cc118bcb37fa701530ee0d348e6f6d903eed87d21f8edb90aa49dfa12ce9",
+  "notes": "El marco de selección toma el color de cada app, el reloj cambia de minuto deslizando y la campana se balancea."
 }
