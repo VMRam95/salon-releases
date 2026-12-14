@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 27,
-  "versionName": "2.8.1",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.1/salon-2.8.1.apk",
+  "versionCode": 29,
+  "versionName": "2.8.3",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.8.3/salon-2.8.3.apk",
   "size": 1467442,
-  "sha256": "a851a4f1c6c9625fd3e38992bf27572143864c07919b48770da90dde8829ff09",
-  "notes": "Dibujos propios en los paneles de Wi-Fi y Bluetooth"
+  "sha256": "7c10d21b744a2018125510cb8704f2fed16c5184a562b4b7b0894ec91f0c81fe",
+  "notes": "Icono de cada app en las notificaciones; el aviso de HDMI desconectado usa el mismo dibujo en gris"
 }
