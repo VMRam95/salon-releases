@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 41,
-  "versionName": "2.9.0",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.9.0/salon-2.9.0.apk",
+  "versionCode": 44,
+  "versionName": "2.9.1",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.9.1/salon-2.9.1.apk",
   "size": 1471538,
-  "sha256": "99c9cc118bcb37fa701530ee0d348e6f6d903eed87d21f8edb90aa49dfa12ce9",
-  "notes": "El marco de selección toma el color de cada app, el reloj cambia de minuto deslizando y la campana se balancea."
+  "sha256": "1ceefda098bf1c651fdb7080edb1f4a62deddf32bc272aabb32f646ac3f3f33d",
+  "notes": "TV en directo abre la antena, el botón EPG abre la guía, el salvapantallas muestra el tiempo como Solo fondo y el marco de selección ya no se queda fuera de la tarjeta"
 }
