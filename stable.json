@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageId": "com.vmram.salon",
-  "versionCode": 44,
-  "versionName": "2.9.1",
-  "url": "https://github.com/VMRam95/salon-releases/releases/download/v2.9.1/salon-2.9.1.apk",
-  "size": 1471538,
-  "sha256": "1ceefda098bf1c651fdb7080edb1f4a62deddf32bc272aabb32f646ac3f3f33d",
-  "notes": "TV en directo abre la antena, el botón EPG abre la guía, el salvapantallas muestra el tiempo como Solo fondo y el marco de selección ya no se queda fuera de la tarjeta"
+  "versionCode": 48,
+  "versionName": "3.1.0",
+  "url": "https://github.com/VMRam95/salon-releases/releases/download/v3.1.0/salon-3.1.0.apk",
+  "size": 446311,
+  "sha256": "5009f1891ab9bd31ccff4aef7e27e28e5253f10493a09ee96fdad069654c1c37",
+  "notes": "En Personalizar → Tema elige Violeta, Océano, Bosque o Cereza con las flechas del mando. Cada tema recuerda su color de acento. También se renuevan los iconos, las entradas HDMI, los paneles, la música y el salvapantallas. Se conservan tus preferencias y las copias anteriores."
 }
